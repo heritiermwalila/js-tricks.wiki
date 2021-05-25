@@ -1,5 +1,4 @@
-# Welcome to the js-tricks!
-## Carousel
+# Carousel
 `class Carousel {...}`
 ### Initialization
 `document.addEventListener("DomContentLoaded", ()=> {
